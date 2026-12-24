@@ -1,0 +1,106 @@
+{
+  "classifier_name": "Random Forest",
+  "features": [
+    "season",
+    "yr",
+    "mnth",
+    "hr",
+    "holiday",
+    "weekday",
+    "workingday",
+    "weathersit",
+    "temp",
+    "atemp",
+    "hum",
+    "windspeed"
+  ],
+  "target": "cnt",
+  "target_unit": "rentals per hour",
+  "cutoff": 100,
+  "class_labels": {
+    "0": "Below capacity",
+    "1": "At or above capacity"
+  },
+  "validation_comparison": {
+    "Logistic Regression": {
+      "recall": 0.7767598842815815,
+      "precision": 0.8656636217087588,
+      "f1": 0.8188055908513342,
+      "accuracy": 0.7948791714614499
+    },
+    "Decision Tree": {
+      "recall": 0.922854387656702,
+      "precision": 0.9396170839469808,
+      "f1": 0.9311603016297738,
+      "accuracy": 0.9185845799769851
+    },
+    "Random Forest": {
+      "recall": 0.9373191899710704,
+      "precision": 0.9548133595284872,
+      "f1": 0.945985401459854,
+      "accuracy": 0.9361334867663982
+    },
+    "Support Vector Machine (SVM)": {
+      "recall": 0.8799421407907425,
+      "precision": 0.9590120861797162,
+      "f1": 0.9177772190093035,
+      "accuracy": 0.9059263521288837
+    }
+  },
+  "regression_validation_mae": 105.9460491664689,
+  "baseline_validation_mae": 139.44303797468353,
+  "baseline_value": 142.0,
+  "test_results": {
+    "regression_test_mae": 104.70373357074345,
+    "classification_test_recall": 0.9373191899710704,
+    "classification_test_precision": 0.9473684210526315,
+    "classification_test_f1": 0.9423170140571983,
+    "classification_test_accuracy": 0.9315304948216341,
+    "confusion_matrix": [
+      [
+        1294,
+        108
+      ],
+      [
+        130,
+        1944
+      ]
+    ],
+    "classification_report": {
+      "0": {
+        "precision": 0.9087078651685393,
+        "recall": 0.9229671897289586,
+        "f1-score": 0.9157820240622788,
+        "support": 1402.0
+      },
+      "1": {
+        "precision": 0.9473684210526315,
+        "recall": 0.9373191899710704,
+        "f1-score": 0.9423170140571983,
+        "support": 2074.0
+      },
+      "accuracy": 0.9315304948216341,
+      "macro avg": {
+        "precision": 0.9280381431105854,
+        "recall": 0.9301431898500145,
+        "f1-score": 0.9290495190597385,
+        "support": 3476.0
+      },
+      "weighted avg": {
+        "precision": 0.9317751818841915,
+        "recall": 0.9315304948216341,
+        "f1-score": 0.9316144663089597,
+        "support": 3476.0
+      }
+    }
+  },
+  "split_sizes": {
+    "train": 10427,
+    "validation": 3476,
+    "test": 3476
+  },
+  "cleaning_rows": {
+    "before": 17379,
+    "after": 17379
+  }
+}
